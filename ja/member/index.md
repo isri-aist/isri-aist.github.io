@@ -87,11 +87,7 @@ permalink: /ja/member/
 <td>横山 利夫 (YOKOYAMA Toshio)</td>
 <td>つくば</td>
 </tr>
-<tr>
-<td>招聘研究員</td>
-<td>加藤 昌彦 (KATO Masahiko)</td>
-<td>つくば</td>
-</tr>
+
 <tr>
 <td>研究部門付き<br/>
 <span style="font-size : 60%;">主)人間情報インタラクション研究部門　人間行動研究グループ 主任研究員</span><br/>
