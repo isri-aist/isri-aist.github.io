@@ -83,11 +83,7 @@ permalink: /en/member/
 <td>YOKOYAMA Toshio</td>
 <td>AIST Tsukuba </td>
 </tr>
-<tr>
-<td>Invited Senior Researcher</td>
-<td>KATO Masahiko</td>
-<td>AIST Tsukuba </td>
-</tr>
+
 <tr>
 <td>Attached to ISRI<br/>
 <span style="font-size : 60%;">(Senior Researcher, Human Informatics and Interaction Research Institute (HIIRI))</span></td>
