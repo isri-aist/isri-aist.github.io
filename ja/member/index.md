@@ -86,7 +86,7 @@ permalink: /ja/member/
 <td>招聘研究員</td>
 <td>横山 利夫 (YOKOYAMA Toshio)</td>
 <td>つくば</td>
-</tr>
+</tr>　
 
 <tr>
 <td>研究部門付き<br/>
