@@ -1,14 +1,14 @@
 ---
 layout: default
-title: お問合せ
+title: お問い合わせ
 lang: ja
 permalink: /ja/contact/
 ---
 
 
-<h1>お問合せ</h1>
+<h1>お問い合わせ</h1>
 <div class="mainContents">
-<p>連携相談につきましては、<a href="https://www.aist.go.jp/aist_j/researcher/aboutus/dep_dithf.html" target="_blank">情報・人間工学領域</a>までお問合せください。<br/>
+<p>連携相談につきましては、<a href="https://www.aist.go.jp/aist_j/researcher/aboutus/dep_dithf.html" target="_blank">情報・人間工学領域</a>までお問い合わせください。<br/>
 <br/>
       なお、連携相談以外のお問い合わせについては以下からご連絡ください。</p>
 <ul>
