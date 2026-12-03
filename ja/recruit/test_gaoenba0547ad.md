@@ -23,8 +23,8 @@ permalink: /ja/recruit/test_gaoenba0547ad/
 <table class="listTable">
 <tbody>
 <tr>
-<th width="20%">募集番号（掲載日）</th>
-<th width="20%">募集グループ</th>
+<th width="15%">募集番号（掲載日）</th>
+<th width="25%">募集グループ</th>
 <th width="10%">職員区分</th>
 <th width="50%">研究内容または業務内容</th>
 </tr>
