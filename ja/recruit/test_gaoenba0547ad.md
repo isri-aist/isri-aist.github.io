@@ -23,13 +23,13 @@ permalink: /ja/recruit/test_gaoenba0547ad/
 <table class="listTable">
 <tbody>
 <tr>
-<th width="20%">募集番号、掲載日</th>
+<th width="20%">募集番号（掲載日）</th>
 <th width="20%">募集グループ</th>
 <th width="10%">職員区分</th>
 <th width="50%">研究内容または業務内容</th>
 </tr>
 <tr>
-<td><a href="../20261203_jrl_2.md/">20261203_jrl_2<br/>2026/12/03</a></td>
+<td><a href="../20261203_jrl_2.md/">20261203_jrl_2</a><br/>（2026/12/03）</td>
 <td>CNRS-産総研ロボット工学連携研究室
 </td>
 <td>二号</td>
