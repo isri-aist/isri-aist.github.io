@@ -28,7 +28,7 @@ permalink: /ja/recruit/
 <th width="50%">研究内容または業務内容</th>
 </tr>
 <tr>
-<td><a href="../20261203_jrl_2/">20261203_jrl_2</a><br/>（2026/12/03）</td>
+<td><a href="/ja/recruit/20261203_jrl_2/">20261203_jrl_2</a><br/>（2026/12/03）</td>
 <td>CNRS-産総研ロボット工学連携研究室
 </td>
 <td>二号</td>
