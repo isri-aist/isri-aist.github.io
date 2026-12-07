@@ -20,7 +20,7 @@ permalink: /en/contact/
 <h3>Intelligent Systems Research Institute</h3>
 <p>Address : AIST Tsukuba Central 2, 1-1-1 Umezono, Tsukuba, Ibaraki, 305-8568,
         Japan<br/>
-        Email: M-isri-info-ml*aist.go.jp (Please convert "*" to "@".)</p>
+        Email: M-isri-info-ml*aist.go.jp (Please replace * with @ when sending.)</p>
 </div>
 <!-- Inquiry end --><br/>
 </div>
