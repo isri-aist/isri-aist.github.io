@@ -18,6 +18,27 @@ permalink: /ja/recruit/
 <h2>契約職員</h2>
 <p>職員区分について：<a href="https://www.aist.go.jp/aist_j/humanres/04keiyaku/index.html" target="_blank">産総研：契約職員募集</a></P>
 <br/>
+<br/>
+      <h4>2026年度募集　※勤務地：臨海副都市センター</h4>
+<table class="listTable">
+<tbody>
+<tr>
+<th width="15%">募集番号（掲載日）</th>
+<th width="25%">募集グループ</th>
+<th width="10%">職員区分</th>
+<th width="50%">研究内容または業務内容</th>
+</tr>
+<tr>
+<td><a href="/ja/recruit/2026-isri_0028/">2026-isri_0028</a><br/>（2026/12/07）</td>
+<td>タスク知能ロボティクス研究グループ<br>Task-Intelligent Robotics Research Group
+</td>
+<td>二号</td>
+<td><div style="text-align: justify;">Research support activities related to development in Social Robotics, Human–Robot Communication, and Human-Centered Embodied Agentic AI, focusing on natural and socially appropriate interactions between humans and robots. Activities include integrating Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and multimodal foundation models to enable verbal and non-verbal communication, conversational turn-taking, social awareness, and context-adaptive robot behaviors.
+</div></td>
+</tr>
+</tbody>
+</table>
+<br/><br/>
 <h4>2027年度募集　※勤務地：つくば</h4>
 <table class="listTable">
 <tbody>
@@ -38,7 +59,7 @@ permalink: /ja/recruit/
 </tbody>
 </table>
 
-<br/><br/>
+<br/>
 <h4>2027年度募集　※勤務地：臨海副都市センター</h4>
 <table class="listTable">
 <tbody>
