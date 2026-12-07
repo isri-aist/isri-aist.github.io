@@ -31,7 +31,7 @@ permalink: /en/
 <p>Address : AIST Tsukuba Central 2, 1-1-1 Umezono, Tsukuba, Ibaraki, 305-8568,
         Japan<br/>
         Phone: +81-29-861-6670<br/>
-        Email: M-isri-info-ml*aist.go.jp (Please convert "*" to "@".)</p>
+        Email: M-isri-info-ml*aist.go.jp  (Please replace * with @ when sending.)</p>
 </div>
 <!-- Inquiry end --><br/>
 </div>
