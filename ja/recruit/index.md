@@ -90,6 +90,6 @@ permalink: /ja/recruit/
 
 <br/>
 <h2>労働者派遣契約</h2>
-      労働者派遣契約ついては、一般競争入札、公募、見積競争等により手続きします。 以下のページをご確認ください。<br/>
-<img align="middle" border="0" src="{{ '/ja/common/img/allaw_m_gray.png' | relative_url }}" style="border-top-border-left-border-right-border-bottom-"/><a href="https://www.aist.go.jp/aist_j/procure/index.html" target="_blank">産総研：調達情報</a><br/>
+      労働者派遣契約ついては、以下のページをご確認ください。<br/>
+<a href="https://www.aist.go.jp/aist_j/procure/index.html" target="_blank">産総研：調達情報</a><br/>
 </div>
