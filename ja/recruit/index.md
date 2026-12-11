@@ -11,13 +11,12 @@ permalink: /ja/recruit/
 <h2>研究職員</h2>
 <p>研究職員を志望される方は、以下のページをご覧ください。<br/>
 <img align="middle" border="0" src="{{ '/ja/common/img/allaw_m_gray.png' | relative_url }}" style="border-top-border-left-border-right-border-bottom-"/><a href="https://www.aist.go.jp/aist_j/humanres/02kenkyu/index.html" target="_blank">産総研：研究職員募集</a></p>
-<ul class="listArrow">
-</ul>
+
 <br/>
 <a id="02" name="02"></a><br />
 <h2>契約職員</h2>
 <p>契約職員の募集情報は以下のページをご覧ください。<br/>
-   <a href="https://www.aist.go.jp/aist_j/humanres/04keiyaku/index.html" target="_blank">産総研：契約職員募集</a><br/><br/>
+  <img align="middle" border="0" src="{{ '/ja/common/img/allaw_m_gray.png' | relative_url }}" style="border-top-border-left-border-right-border-bottom-"/><a href="https://www.aist.go.jp/aist_j/humanres/04keiyaku/index.html" target="_blank">産総研：契約職員募集</a><br/><br/>
 当研究部門の募集案件がある場合、以下の手順で募集要項を確認することができます。</p>
 <h5>募集要項の確認方法</h5>
       <ol>
