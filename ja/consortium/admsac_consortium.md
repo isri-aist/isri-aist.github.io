@@ -46,18 +46,19 @@ alt="バス停のデジタルサイネージに到着案内が表示され、自
 <h4>年会費</h4>
 <ul>
 <li>法人会員：10万円、個人会員：3万円、協力会員、特別会員：無料</li>
+<li>初年度の2026年度は年度途中に設置されたため、法人会員：３万円、個人会員：１万円に減額</li>
 <li>年度（4 月～3 月）途中の入会でも年会費は同じですのでご了承ください。</li>
 </ul>
 
 <h4>入会申込書</h4>
 <ul>
-<li><a href="/ja/consortium/admsac/ADMSAC_form_202611.docx">入会申込書</a>［WORD形式：22KB］、<a href="/ja/consortium/admsac/ADMSAC_form_202611.pdf">入会申込書</a>［PDF形式：290KB］</li>
+<li><a href="/ja/consortium/admsac/ADMSAC_form_202612.docx">入会申込書</a>［WORD形式：22KB］、<a href="/ja/consortium/admsac/ADMSAC_form_202612.pdf">入会申込書</a>［PDF形式：292KB］</li>
 <li>申込書に必要事項をご記入の上、メールにて事務局までお送りください。</li>
 </ul>
 
 <h4>資料</h4>
 <ul>
-<li><a href="/ja/consortium/admsac/ADMSAC-info20261119.pdf">自動運転移動サービス社会実装コンソーシアム設置説明と入会募集資料</a>［PDF形式：1,272KB］</li>
+<li><a href="/ja/consortium/admsac/ADMSAC-info20261216.pdf">自動運転移動サービス社会実装コンソーシアム設置説明と入会募集資料</a>［PDF形式：1,274KB］</li>
 </ul>
 
 
