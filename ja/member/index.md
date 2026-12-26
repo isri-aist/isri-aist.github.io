@@ -42,7 +42,7 @@ permalink: /ja/member/
 <span style="font-size : 60%;">主)次世代ものづくり実装研究センター副センター長、チーム長</span><br/>
 <span style="font-size : 60%;">兼)CNRS-産総研ロボット工学連携研究室長</span><br/>
 <span style="font-size : 60%;">兼)三菱電機-産総研 Human-Centric システムデザイン連携研究室</span></td>
-<td><a href="{{ '/isri-jrl/jp/members/member-kanehiro.html' | relative_url }}" target="_blank">金広 文男 (KANEHIRO Fumio)</a></td>
+<td><a href="https://jrl.cnrs.fr/ja/members/member-kanehiro.html" target="_blank">金広 文男 (KANEHIRO Fumio)</a></td>
 <td>臨海/つくば</td>
 </tr>
 <tr>
@@ -293,42 +293,42 @@ permalink: /ja/member/
 <span style="font-size : 60%;">主務)次世代ものづくり実装研究センター副センター長、チーム長</span><br/>
 <span style="font-size : 60%;">兼務)インテリジェントシステム研究部門　副研究部門長</span><br/>
 <span style="font-size : 60%;">兼務三菱電機-産総研 Human-Centric システムデザイン連携研究室付</span></td>
-<td><a href="{{ '/isri-jrl/jp/members/member-kanehiro.html' | relative_url }}" target="_blank">金広 文男 (KANEHIRO Fumio)</a></td>
+<td><a href="https://jrl.cnrs.fr/ja/members/member-kanehiro.html" target="_blank">金広 文男 (KANEHIRO Fumio)</a></td>
 <td>つくば/臨海</td>
 </tr>
 <tr>
 <td>副連携研究室長<br/>
 <span style="font-size : 60%;">兼務豊田自動織機-産総研アドバンスト・ロジスティクス連携研究ラボ　副連携研究ラボ長</span></td>
-<td><a href="{{ '/isri-jrl/jp/members/member-kaminaga.html' | relative_url }}" target="_blank">神永 拓 (KAMINAGA Hiroshi)</a></td>
+<td><a href="https://jrl.cnrs.fr/ja/members/member-kaminaga.html" target="_blank">神永 拓 (KAMINAGA Hiroshi)</a></td>
 <td>つくば</td>
 </tr>
 <tr>
 <td>主任研究員<br/>
 <span style="font-size : 60%;">兼務)三菱電機-産総研 Human-Centric システムデザイン連携研究室</span></td>
-<td><a href="{{ '/isri-jrl/jp/members/member-cisneros.html' | relative_url }}" target="_blank">Cisneros Limon Rafael</a></td>
+<td><a href="https://jrl.cnrs.fr/ja/members/member-cisneros.html" target="_blank">Cisneros Limon Rafael</a></td>
 <td>つくば</td>
 </tr>
 <tr>
 <td>主任研究員<br/>
 <span style="font-size : 60%;">兼務)三菱電機-産総研 Human-Centric システムデザイン連携研究室</span></td>
-<td><a href="{{ '/isri-jrl/jp/members/member-benalleguem.html' | relative_url }}" target="_blank">Mehdi Benallegue</a></td>
+<td><a href="https://jrl.cnrs.fr/ja/members/member-benalleguem.html" target="_blank">Mehdi Benallegue</a></td>
 <td>つくば</td>
 </tr>
 <tr>
 <td>主任研究員<br/>
 <span style="font-size : 60%;">主務)次世代ものづくり実装研究センター</span></td>
-<td><a href="{{ '/isri-jrl/jp/members/member-kumagai.html' | relative_url }}" target="_blank">熊谷 伊織(KUMAGAI Iori)</a></td>
+<td><a href="https://jrl.cnrs.fr/ja/members/member-kumagai.html" target="_blank">熊谷 伊織(KUMAGAI Iori)</a></td>
 <td>臨海</td>
 </tr>
 <tr>
 <td>主任研究員<br/>
 <span style="font-size : 60%;">主務)次世代ものづくり実装研究センター</span></td>
-<td><a href="{{ '/isri-jrl/jp/members/member-murooka.html' | relative_url }}" target="_blank">室岡 雅樹 (MUROOKA Masaki)</a></td>
+<td><a href="https://jrl.cnrs.fr/ja/members/member-murooka.html" target="_blank">室岡 雅樹 (MUROOKA Masaki)</a></td>
 <td>臨海</td>
 </tr>
 <tr>
 <td>研究員</td>
-<td><a href="{{ '/isri-jrl/jp/members/member-aandre.html' | relative_url }}" target="_blank">Andre Antoine</a></td>
+<td><a href="https://jrl.cnrs.fr/ja/members/member-aandre.html" target="_blank">Andre Antoine</a></td>
 <td>つくば</td>
 </tr>
 <tr>
@@ -353,7 +353,7 @@ permalink: /ja/member/
 </tr>
 <tr>
 <td>キャリアエキスパート</td>
-<td><a href="{{ '/isri-jrl/jp/members/member-kaneko.html' | relative_url }}" target="_blank">金子 健二 (KANEKO Kenji)</a></td>
+<td><a href="https://jrl.cnrs.fr/ja/members/member-kaneko.html" target="_blank">金子 健二 (KANEKO Kenji)</a></td>
 <td>つくば</td>
 </tr>
 </tbody>
@@ -420,7 +420,7 @@ permalink: /ja/member/
 <span style="font-size : 60%;">主務)次世代ものづくり実装研究センター副センター長、チーム長<br/>
             兼務)インテリジェントシステム研究部門 副研究部門長</span><br/>
 <span style="font-size : 60%;">兼務)CNRS-産総研ロボット工学連携研究室長</span></td>
-<td><a href="{{ '/isri-jrl/jp/members/member-kanehiro.html' | relative_url }}" target="_blank">金広 文男 (KANEHIRO Fumio)</a></td>
+<td><a href="https://jrl.cnrs.fr/ja/members/member-kanehiro.html" target="_blank">金広 文男 (KANEHIRO Fumio)</a></td>
 <td>つくば/臨海</td>
 </tr>
 <tr>
@@ -441,12 +441,12 @@ permalink: /ja/member/
 </tr>
 <tr>
 <td><span style="font-size : 60%;">主務)CNRS-産総研ロボット工学連携研究室 </span></td>
-<td><a href="{{ '/isri-jrl/jp/members/member-cisneros.html' | relative_url }}" target="_blank">Cisneros Limon Rafael</a></td>
+<td><a href="https://jrl.cnrs.fr/ja/members/member-cisneros.html" target="_blank">Cisneros Limon Rafael</a></td>
 <td>つくば</td>
 </tr>
 <tr>
 <td><span style="font-size : 60%;">主務)CNRS-産総研ロボット工学連携研究室 </span></td>
-<td><a href="{{ '/isri-jrl/jp/members/member-benalleguem.html' | relative_url }}" target="_blank">Mehdi Benallegue</a></td>
+<td><a href="https://jrl.cnrs.fr/ja/members/member-benalleguem.html" target="_blank">Mehdi Benallegue</a></td>
 <td>つくば</td>
 </tr>
 <tr>

@@ -42,7 +42,7 @@ permalink: /en/member/
 <span style="font-size : 60%;">(Integrated Research Center for Advanced Manufacturing)</span><br/>
 <span style="font-size : 60%;">(CNRS-AIST JRL (Joint Robotics Laboratory), IRL3218),</span><br/>
 <span style="font-size : 60%;">(Mitsubishi Electric-AIST Human-Centric System Design CRL)</span></td>
-<td><a href="{{ '/isri-jrl/en/members/member-kanehiro.html' | relative_url }}" target="_blank">KANEHIRO Fumio</a></td>
+<td><a href="https://jrl.cnrs.fr/members/member-kanehiro.html" target="_blank">KANEHIRO Fumio</a></td>
 <td>AIST Tokyo Waterfron/AIST Tsukuba </td>
 </tr>
 <tr>
@@ -293,38 +293,38 @@ permalink: /en/member/
 <span style="font-size : 60%;">(Integrated Research Center for Advanced Manufacturing)</span><br/>
 <span style="font-size : 60%;">(CNRS-AIST JRL (Joint Robotics Laboratory), IRL3218),</span><br/>
 <span style="font-size : 60%;">(Mitsubishi Electric-AIST Human-Centric System Design CRL)</span></td>
-<td><a href="{{ '/isri-jrl/en/members/member-kanehiro.html' | relative_url }}" target="_blank">KANEHIRO Fumio</a></td>
+<td><a href="https://jrl.cnrs.fr/members/member-kanehiro.html" target="_blank">KANEHIRO Fumio</a></td>
 <td>AIST Tokyo Waterfron/AIST Tsukuba </td>
 </tr>
 <tr>
 <td><span style="font-size : 60%;">(TICO-AIST Cooperative Research Laboratory for Advanced Logistics)</span></td>
-<td><a href="{{ '/isri-jrl/en/members/member-kaminaga.html' | relative_url }}" target="_blank">KAMINAGA Hiroshi</a></td>
+<td><a href="https://jrl.cnrs.fr/members/member-kaminaga.html" target="_blank">KAMINAGA Hiroshi</a></td>
 <td rowspan="6">AIST Tsukuba</td>
 </tr>
 <tr>
 <td>Senior Researcher,<br/>
 <span style="font-size : 60%;">(Mitsubishi Electric-AIST Human-Centric System Design CRL)</span></td>
-<td><a href="{{ '/isri-jrl/en/members/member-cisneros.html' | relative_url }}" target="_blank">Cisneros Limon Rafael</a></td>
+<td><a href="https://jrl.cnrs.fr/members/member-cisneros.html" target="_blank">Cisneros Limon Rafael</a></td>
 </tr>
 <tr>
 <td>Senior Researcher,<br/>
 <span style="font-size : 60%;">(Mitsubishi Electric-AIST Human-Centric System Design CRL)</span></td>
-<td><a href="{{ '/isri-jrl/en/members/member-benalleguem.html' | relative_url }}" target="_blank">Mehdi Benallegue</a></td>
+<td><a href="https://jrl.cnrs.fr/members/member-benalleguem.html" target="_blank">Mehdi Benallegue</a></td>
 </tr>
 <tr>
 <td>Senior Researcher<br/>
 <span style="font-size : 60%;">(Integrated Research Center for Advanced Manufacturing)</span></td>
-<td><a href="{{ '/isri-jrl/en/members/member-kumagai.html' | relative_url }}" target="_blank">KUMAGAI Iori</a></td>
+<td><a href="https://jrl.cnrs.fr/members/member-kumagai.html" target="_blank">KUMAGAI Iori</a></td>
 </tr>
 <tr>
 <td>Senior Researcher<br/>
 <span style="font-size : 60%;">(Integrated Research Center for Advanced Manufacturing)<br/>
             (Artificial Intelligence Research Center)</span></td>
-<td><a href="{{ '/isri-jrl/en/members/member-murooka.html' | relative_url }}" target="_blank">MUROOKA Masaki</a></td>
+<td><a href="https://jrl.cnrs.fr/members/member-murooka.html" target="_blank">MUROOKA Masaki</a></td>
 </tr>
 <tr>
 <td>Researcher</td>
-<td><a href="{{ '/isri-jrl/en/members/member-aandre.html' | relative_url }}" target="_blank">Andre Antoine</a></td>
+<td><a href="https://jrl.cnrs.fr/members/member-aandre.html" target="_blank">Andre Antoine</a></td>
 </tr>
 <tr>
 <td><span style="font-size : 60%;">(Artificial Intelligence Research Center, team leader) </span></td>
@@ -348,7 +348,7 @@ permalink: /en/member/
 </tr>
 <tr>
 <td>Career Expert</td>
-<td><a href="{{ '/isri-jrl/en/members/member-kaneko.html' | relative_url }}" target="_blank">KANEKO Kenji</a></td>
+<td><a href="https://jrl.cnrs.fr/members/member-kaneko.html" target="_blank">KANEKO Kenji</a></td>
 <td> </td>
 </tr>
 </tbody>
@@ -417,7 +417,7 @@ permalink: /en/member/
 <td><span style="font-size : 60%;">(Integrated Research Center for Advanced Manufacturing)<br/>
             (Intelligent Systems Research Institute)</span><br/>
 <span style="font-size : 60%;">(CNRS-AIST JRL (Joint Robotics Laboratory), IRL3218)</span></td>
-<td><a href="{{ '/isri-jrl/en/members/member-kanehiro.html' | relative_url }}" target="_blank">KANEHIRO Fumio</a></td>
+<td><a href="https://jrl.cnrs.fr/members/member-kanehiro.html" target="_blank">KANEHIRO Fumio</a></td>
 <td>AIST Tokyo Waterfron/AIST Tsukuba </td>
 </tr>
 <tr>
@@ -438,12 +438,12 @@ permalink: /en/member/
 </tr>
 <tr>
 <td><span style="font-size : 60%;">(CNRS-AIST JRL (Joint Robotics Laboratory), IRL3218)</span></td>
-<td><a href="{{ '/isri-jrl/en/members/member-cisneros.html' | relative_url }}" target="_blank">Cisneros Limon Rafael</a></td>
+<td><a href="https://jrl.cnrs.fr/members/member-cisneros.html" target="_blank">Cisneros Limon Rafael</a></td>
 <td></td>
 </tr>
 <tr>
 <td><span style="font-size : 60%;">(CNRS-AIST JRL (Joint Robotics Laboratory), IRL3218)</span></td>
-<td><a href="{{ '/isri-jrl/en/members/member-benalleguem.html' | relative_url }}" target="_blank">Mehdi Benallegue</a></td>
+<td><a href="https://jrl.cnrs.fr/members/member-benalleguem.html" target="_blank">Mehdi Benallegue</a></td>
 <td></td>
 </tr>
 <tr>
