@@ -217,7 +217,7 @@ permalink: /ja/groups/
           <tbody>
             <tr>
               <th align="right" valign="top" style="text-align : right;" width="90"><nobr>研究拠点：</nobr></th>
-              <td valign="top" align="left">つくばセンター　本部情報研究棟</td>
+              <td valign="top" align="left">つくばセンター　本部情報棟</td>
             </tr>
             <tr>
               <th align="right" valign="top" style="text-align : right;">メンバー：</th>
